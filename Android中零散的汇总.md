@@ -18,4 +18,7 @@
 [MPAndroidChart 图表控件](https://github.com/PhilJay/MPAndroidChart)
 * Android PDF 控件
 [Android PDF 控件](https://github.com/barteksc/AndroidPdfViewer)
-
+* 自定义位置计算
+[自定义位置计算](https://blog.csdn.net/liuwan1992/article/details/65442269)
+* 绘制文字
+[绘制文件](https://blog.csdn.net/akaic/article/details/80041617)
